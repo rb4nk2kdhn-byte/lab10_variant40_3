@@ -1,0 +1,3 @@
+{"op":"ADJUST","id":503,"da":-80,"db":-60}
+{"op":"MOVE","id":503,"group":"NEW"}
+{"op":"ADD","record":{"id":9240,"group":"NEW","a":20,"b":30}}
